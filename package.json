@@ -1,0 +1,38 @@
+{
+  "name": "create-wp-ability-kit",
+  "version": "1.0.0",
+  "description": "Scaffold WordPress Ability Kit plugins",
+  "main": "lib/generator.js",
+  "bin": {
+    "create-wp-ability-kit": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node bin/cli.js --help"
+  },
+  "keywords": [
+    "wordpress",
+    "abilities",
+    "plugin",
+    "generator",
+    "scaffold",
+    "cli"
+  ],
+  "author": "thescubageek",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thescubageek/create-wp-ability-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/thescubageek/create-wp-ability-kit/issues"
+  },
+  "homepage": "https://github.com/thescubageek/create-wp-ability-kit#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "templates"
+  ]
+}
